@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "Capstone submission Python",
+        "description": "",
+        "category": "Project",
+        "priority": "High",
+        "due_date": "2026-12-07",
+        "status": "Pending",
+        "completed_date": null
+    },
+    {
+        "id": 2,
+        "name": "Capstone data handling",
+        "description": "",
+        "category": "Project",
+        "priority": "High",
+        "due_date": "2026-12-04",
+        "status": "Completed",
+        "completed_date": "2026-12-03"
+    },
+    {
+        "id": 3,
+        "name": "Capstone web development",
+        "description": "",
+        "category": "Project",
+        "priority": "High",
+        "due_date": "2026-12-04",
+        "status": "Completed",
+        "completed_date": "2026-12-03"
+    },
+    {
+        "id": 4,
+        "name": "Communication skills presentation",
+        "description": "Prepare slides and talking points for class presentation",
+        "category": "Academic",
+        "priority": "Medium",
+        "due_date": "2026-12-01",
+        "status": "In Progress",
+        "completed_date": null
+    },
+    {
+        "id": 5,
+        "name": "Maths worksheet",
+        "description": "",
+        "category": "Academic",
+        "priority": "High",
+        "due_date": "2026-12-06",
+        "status": "In Progress",
+        "completed_date": null
+    }
+]

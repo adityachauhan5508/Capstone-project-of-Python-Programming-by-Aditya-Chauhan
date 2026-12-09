@@ -1,0 +1,6 @@
+id,name,description,category,priority,due_date,status,completed_date
+1,Capstone submission Python,,Project,High,2026-12-07,Pending,
+2,Capstone data handling,,Project,High,2026-12-04,Completed,2026-12-03
+3,Capstone web development,,Project,High,2026-12-04,Completed,2026-12-03
+4,Communication skills presentation,Prepare slides and talking points for class presentation,Academic,Medium,2026-12-01,In Progress,
+5,Maths worksheet,,Academic,High,2026-12-06,In Progress,
